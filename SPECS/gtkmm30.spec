@@ -10,7 +10,7 @@
 %global pangomm_version 2.38.2
 
 Name:           gtkmm30
-Version:        3.22.0
+Version:        3.22.2
 Release:        1%{?dist}
 Summary:        C++ interface for the GTK+ library
 
@@ -108,6 +108,14 @@ find $RPM_BUILD_ROOT -name '*.la' -exec rm -f {} ';'
 
 
 %changelog
+* Fri Nov 03 2017 Kalev Lember <klember@redhat.com> - 3.22.2-1
+- Update to 3.22.2
+- Related: #1488581
+
+* Mon Oct  2 2017 Matthias Clasen <mclasen@redhat.com> - 3.22.0-2
+- Rebuild for Wayland support
+- Resolves: #1488581
+
 * Tue Sep 20 2016 Kalev Lember <klember@redhat.com> - 3.22.0-1
 - Update to 3.22.0
 - Resolves: #1386982
