@@ -11,7 +11,7 @@
 
 Name:           gtkmm30
 Version:        3.22.2
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        C++ interface for the GTK+ library
 
 License:        LGPLv2+
@@ -108,6 +108,10 @@ find $RPM_BUILD_ROOT -name '*.la' -exec rm -f {} ';'
 
 
 %changelog
+* Thu Oct 15 2020 Tomas Popela <tpopela@redhat.com> - 3.22.2-3
+- Rebuild for the annobin fixes
+- Resolves: rhbz#1704013
+
 * Wed Feb 07 2018 Fedora Release Engineering <releng@fedoraproject.org> - 3.22.2-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
